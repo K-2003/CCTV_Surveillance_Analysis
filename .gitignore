@@ -1,0 +1,48 @@
+
+# Compiled OMNeT++ files
+/out/
+*.o
+*.obj
+*.dll
+*.exe
+*.so
+*.a
+*.d
+
+# Raw simulation results and packet logs
+/simulations/results/
+*.sca
+*.vec
+*.vci
+*.elog
+
+# Generated video frames
+/video_analysis/original_frames/
+/video_analysis/received_frames/
+
+# Large intermediate analysis files
+/results/frame_loss_results/all_frame_status.csv
+/results/frame_loss_results/playback_manifest.csv
+/results/frame_loss_results/frame_status_N*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+~$*
+
+# IDE temporary settings
+.metadata/
+.settings/
+
+# Credentials
+.env
+.env.*
+/video_analysis.zip

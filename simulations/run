@@ -1,0 +1,4 @@
+#!/bin/sh
+cd `dirname $0`
+../src/cctv_surveillance_analysis -n .:../src $*
+# for shared lib, use: opp_run -l ../src/cctv_surveillance_analysis -n .:../src $*

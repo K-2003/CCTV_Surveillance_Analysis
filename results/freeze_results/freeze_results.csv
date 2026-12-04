@@ -1,0 +1,7 @@
+Cameras,Total_Freeze_Events,Average_Freeze_Events,Average_Freeze_Duration_s,Average_Blackout_s,Average_Interruption_s,Average_Event_Duration_s,Longest_Freeze_s,Freeze_Percent,Blackout_Percent,Interruption_Percent,Normal_Playback_Percent,Fully_Unavailable_Cameras
+5,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0
+10,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0
+15,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0
+20,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0
+25,3,0.12,6.47232,0.0,6.47232,53.936,53.952,11.985777777777777,0.0,11.985777777777777,88.01422222222222,0
+30,99,3.3,3.4159999999999995,23.4256,26.841599999999996,1.0351515151515152,4.5120000000000005,6.325925925925926,43.38074074074074,49.70666666666666,50.29333333333334,13
